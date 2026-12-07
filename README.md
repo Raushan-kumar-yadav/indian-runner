@@ -20,7 +20,7 @@ I designed, modeled, textured and programmed it myself between **2020 and 2022**
 
 Inside the project zip on my MEGA cloud drive, the Unreal project file `indian_runner5.uproject` was last modified on **6/1/2022, 17:54**:
 
-![Opening indian_runner5.zip on MEGA: indian_runner5.uproject, last modified 6/1/2022, 17:54](media/uproject-date-proof.gif)
+![Opening indian_runner5.zip on MEGA: indian_runner5.uproject, last modified 6/1/2022, 17:54](media/mega-uproject-2022-06-01.gif)
 
 The full project (`indian_runner5.zip`, 305.3 MB) was last modified on **7/17/2022, 19:59**, as shown in my MEGA cloud drive:
 
