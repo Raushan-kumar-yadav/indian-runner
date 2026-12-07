@@ -71,9 +71,17 @@ I added it to MEGA on **9/10/2022**. The Android shipping builds (`indian_runner
 
 ```
 media/            Gameplay video / GIF, screenshots, date proof
-sample-assets/
-  WAP-4/          WAP-4 locomotive model and materials (UE4 .uasset)
-  WAP-7/          WAP-7 locomotive model and materials (UE4 .uasset)
+sample-assets/    A few UE4 .uasset files from the project
+  WAP-4/          WAP-4 locomotive model and materials
+  WAP-7/          WAP-7 locomotive model and materials
+  Blueprints/
+    Obstacles/    Train, barrier, coin, magnet and shoes obstacle / pickup Blueprints
+    Tiles/        Station and starting track tiles
+    MainMenu/     Character selection widget and menu pawn
+  Props/          Coin, magnet, shoes, barrier, van, truck, station and tree models
+  Materials/      Curved-world material
+  Camera/         Death camera shake
+  UI/             Power-up timer bars, fades, settings, pause, resume and end-game screens
 ```
 
 > **Note:** This repo is a **showcase only**. The project source, Blueprints, levels and the rest of the assets are not included, so the game can't be built from here. To play it, install the APK from [Releases](../../releases/latest).
