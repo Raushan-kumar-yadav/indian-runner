@@ -86,11 +86,27 @@ sample-assets/    A few UE4 .uasset files from the project
 
 > **Note:** This repo is a **showcase only**. The project source, Blueprints, levels and the rest of the assets are not included, so the game can't be built from here. To play it, install the APK from [Releases](../../releases/latest).
 
-## 📲 Install the APK
+## 📲 Setup
 
-1. Download `indian_runner5-Android-Shipping-arm64.apk` from [Releases](../../releases/latest).
-2. On your Android phone, allow **Install unknown apps** for your browser or file manager.
-3. Open the APK and install it. It needs a 64-bit (arm64) device.
+First, download `indian_runner5-Android-Shipping-arm64.apk` from [Releases](../../releases/latest).
+
+### Option 1: Android phone
+
+1. On your phone, allow **Install unknown apps** for your browser or file manager.
+2. Open the APK and install it. It needs a 64-bit (arm64) device.
+3. Open **indian_runner5** from your app drawer.
+
+### Option 2: LDPlayer emulator on PC (no phone needed)
+
+If you don't want to install it on your personal Android phone, you can test it on Windows with the **LDPlayer** Android emulator. The gameplay video was recorded this way.
+
+1. Download and install **LDPlayer 9** from [ldplayer.net](https://www.ldplayer.net/).
+2. Open LDPlayer and wait for the Android home screen to load.
+3. Drag the APK file onto the LDPlayer window, or click **APK** (Install APK) in the right-side toolbar and select it.
+4. Open **indian_runner5** from the LDPlayer home screen.
+5. *(Optional)* For the right screen shape, go to **Settings → Display** and pick a **Mobile** (portrait) resolution, such as 900 × 1600.
+
+> **Tip:** If the emulator runs slowly, turn on **Virtualization (VT-x / AMD-V)** in your PC's BIOS. LDPlayer shows whether VT is enabled in its settings.
 
 ## ⚖️ License
 
