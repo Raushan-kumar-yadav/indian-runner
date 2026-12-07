@@ -22,12 +22,6 @@ The full project (`indian_runner5.zip`, 305.3 MB) was last modified on **7/17/20
 
 ![indian_runner5.zip on MEGA, last modified 7/17/2022, 19:59](media/mega-zip-2022-07-17.png)
 
-I added it to MEGA on **9/10/2022**. The Android shipping builds (`indian_runner5-Android-Shipping-arm64.apk` / `armv7.apk`) are dated **10/15/2022**. This clip is a screen recording of the MEGA file info, zoomed in on the date:
-
-<p align="center">
-  <img src="media/upload-date-proof.gif" alt="MEGA file info zoomed in to the Date added field: 9/10/2022" width="720">
-</p>
-
 <details>
 <summary>Full MEGA file history (APK builds, project zip, install scripts)</summary>
 
